@@ -1,4 +1,4 @@
-# WhatsApp Web Clone 💬
+# WhatsApp Web Clone 
 
 A responsive WhatsApp Web Clone built using **React.js, JavaScript and CSS**.
 
